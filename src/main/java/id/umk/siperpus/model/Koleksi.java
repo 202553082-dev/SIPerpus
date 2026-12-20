@@ -87,6 +87,16 @@ public abstract class Koleksi {
         stok += jumlah;
     }
 
+    /** Penerbit, hanya diisi oleh Buku (kolom penerbit). Default: null. */
+    public String getPenerbit() {
+        return null;
+    }
+
+    /** Prodi, hanya diisi oleh Skripsi (kolom prodi). Default: null. */
+    public String getProdi() {
+        return null;
+    }
+
     /** Denda keterlambatan untuk sejumlah eksemplar selama sekian hari. */
     public abstract int hitungDenda(int hariTerlambat, int jumlah);
 

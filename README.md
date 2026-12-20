@@ -8,7 +8,7 @@ Proyek UAS Praktek Pemrograman Berorientasi Obyek (SOB213), Universitas Muria Ku
 
 ## Fitur
 - Login petugas, menu utama
-- CRUD Data Anggota (Mahasiswa/Dosen) + validasi + pencarian
+- CRUD Data Anggota dan Data Koleksi (Buku/Skripsi) + validasi, cek duplikat, pencarian
 
 ## Kebutuhan
 - JDK 17 atau lebih baru, Apache Maven

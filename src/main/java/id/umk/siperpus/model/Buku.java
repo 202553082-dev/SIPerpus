@@ -14,6 +14,7 @@ public class Buku extends Koleksi {
         setPenerbit(penerbit);
     }
 
+    @Override
     public String getPenerbit() {
         return penerbit;
     }

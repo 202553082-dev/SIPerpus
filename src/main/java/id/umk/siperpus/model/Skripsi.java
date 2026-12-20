@@ -14,6 +14,7 @@ public class Skripsi extends Koleksi {
         setProdi(prodi);
     }
 
+    @Override
     public String getProdi() {
         return prodi;
     }
