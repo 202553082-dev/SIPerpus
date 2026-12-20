@@ -47,6 +47,16 @@ public class Dosen extends Anggota {
     }
 
     @Override
+    public String getNomorInduk() {
+        return nidn;
+    }
+
+    @Override
+    public String getProdiUnit() {
+        return unit;
+    }
+
+    @Override
     public String getJenis() {
         return "Dosen";
     }

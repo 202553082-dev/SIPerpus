@@ -47,6 +47,16 @@ public class Mahasiswa extends Anggota {
     }
 
     @Override
+    public String getNomorInduk() {
+        return nim;
+    }
+
+    @Override
+    public String getProdiUnit() {
+        return prodi;
+    }
+
+    @Override
     public String getJenis() {
         return "Mahasiswa";
     }
