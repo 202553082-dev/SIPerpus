@@ -51,6 +51,7 @@ public class MenuUtama extends JFrame {
 
         tambahHalaman("Anggota", "Data Anggota", Ikon.Jenis.ANGGOTA, new FormAnggota());
         tambahHalaman("Koleksi", "Data Koleksi", Ikon.Jenis.BUKU, new FormKoleksi());
+        tambahHalaman("Transaksi", "Transaksi Peminjaman", Ikon.Jenis.TRANSAKSI, new FormTransaksi(this.petugas));
 
         JPanel akar = new JPanel(new BorderLayout());
         akar.add(buatHeader(), BorderLayout.NORTH);
