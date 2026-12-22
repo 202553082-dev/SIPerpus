@@ -10,9 +10,11 @@ Proyek UAS Praktek Pemrograman Berorientasi Obyek (SOB213), Universitas Muria Ku
 - Login petugas, menu utama
 - CRUD Data Anggota dan Data Koleksi + validasi, cek duplikat, pencarian
 - Transaksi peminjaman (master-detail, commit/rollback) dan pengembalian dengan denda
+- Laporan L1 (bukti peminjaman) dan L2 (rekap per periode): preview, cetak, ekspor PDF
+- Laporan tambahan L3 (5 anggota paling aktif per bulan) dan L4 (daftar tunggakan + perkiraan denda): preview, cetak, ekspor PDF
 
 ## Kebutuhan
-- JDK 17 atau lebih baru, Apache Maven
+- JDK 25, Apache Maven
 - XAMPP (MySQL/MariaDB) dengan engine InnoDB
 - Visual Studio Code + Extension Pack for Java
 
@@ -69,3 +71,15 @@ mvn exec:java "-Dexec.mainClass=id.umk.siperpus.DemoPolymorphism"
 - `docs/rancangan-hari1.md`: deskripsi kasus, aturan bisnis, class, tabel, dan rencana per hari
 - `docs/diagram/SIPerpus_ClassDiagram.mdj` dan `.png`: Class Diagram (buka dengan StarUML)
 - `docs/diagram/SIPerpus_ERD.mdj` dan `.png`: ERD 5 tabel (buka dengan StarUML)
+- `docs/gambar/`: tangkapan layar aplikasi (login, anggota, koleksi, transaksi, laporan, PDF)
+
+## Pengujian black-box
+File `src/test/java/id/umk/siperpus/UjiBlackBox.java` berisi 12 kasus uji otomatis
+(sama dengan tabel 7.1 di template, termasuk laporan tambahan L3 dan L4). Data yang diubah saat uji dikembalikan seperti semula.
+
+1. Import ulang `sql/siperpus.sql` agar data contoh masih asli.
+2. Jalankan dari VS Code (buka file, klik **Run** di atas `main`), atau:
+   ```powershell
+   mvn test-compile exec:java "-Dexec.mainClass=id.umk.siperpus.UjiBlackBox" "-Dexec.classpathScope=test"
+   ```
+3. Hasil yang diharapkan: `12 lulus, 0 gagal dari 12 kasus uji.`

@@ -13,6 +13,8 @@
   <properties>
     <maven.compiler.release>21</maven.compiler.release>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+    <!-- class yang dijalankan "mvn exec:java"; bisa diganti lewat -Dexec.mainClass=... -->
+    <exec.mainClass>id.umk.siperpus.Main</exec.mainClass>
   </properties>
 
   <dependencies>
@@ -39,9 +41,6 @@
         <groupId>org.codehaus.mojo</groupId>
         <artifactId>exec-maven-plugin</artifactId>
         <version>3.5.0</version>
-        <configuration>
-          <mainClass>id.umk.siperpus.Main</mainClass>
-        </configuration>
       </plugin>
     </plugins>
   </build>

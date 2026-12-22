@@ -1,6 +1,7 @@
 package id.umk.siperpus.util;
 
 import java.time.LocalDate;
+import java.time.YearMonth;
 import java.time.format.DateTimeParseException;
 
 /** Class bantu untuk format angka rupiah dan tanggal. */
@@ -19,6 +20,15 @@ public class Format {
             return LocalDate.parse(teks.trim());
         } catch (DateTimeParseException e) {
             throw new IllegalArgumentException(namaField + " harus berformat yyyy-MM-dd, contoh 2026-12-20.");
+        }
+    }
+
+    /** Mengubah teks yyyy-MM menjadi YearMonth, atau melempar IllegalArgumentException. */
+    public static YearMonth bulan(String teks, String namaField) {
+        try {
+            return YearMonth.parse(teks.trim());
+        } catch (DateTimeParseException e) {
+            throw new IllegalArgumentException(namaField + " harus berformat yyyy-MM, contoh 2026-12.");
         }
     }
 

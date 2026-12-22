@@ -126,6 +126,18 @@ public class Peminjaman {
         this.status = SELESAI;
     }
 
+    /**
+     * L4: perkiraan denda bila transaksi ini terlambat sekian hari.
+     * Tiap koleksi memakai tarifnya sendiri lewat hitungDenda() (polymorphism Buku/Skripsi).
+     */
+    public int hitungPerkiraanDenda(int hariTerlambat) {
+        int total = 0;
+        for (DetailPeminjaman d : details) {
+            total += d.getKoleksi().hitungDenda(hariTerlambat, d.getJumlah());
+        }
+        return total;
+    }
+
     /** Total denda: loop atas detail, tanpa instanceof / if jenis. */
     public int getTotalDenda() {
         int total = 0;
